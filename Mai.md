@@ -1,1 +1,1 @@
-Is a library for console graphic programs, its can create on canvas of characters different shapes (not many now), lines. Also mai maked for work with layers, which do programming console programs simpler. You can pretend, what this wiki has a lot of text :)
+Mai is a library for console graphic programs, its can create on canvas of characters different shapes (not many now), lines. Also mai maked for work with layers, which do programming console programs simpler. You can pretend, what this wiki has a lot of text :)
