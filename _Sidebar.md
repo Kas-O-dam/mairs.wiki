@@ -6,4 +6,5 @@ You can find here:
 ***
 `about mai`
 ***
-`other` 
+`other`
+***
